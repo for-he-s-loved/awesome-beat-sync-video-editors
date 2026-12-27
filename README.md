@@ -29,6 +29,7 @@ These need no install, no signup, no watermark.
 - **[Cutflux](https://cutflux.app)** — Drop a video, drop a song, the AI snaps every cut to the beat. Free, no login, no watermark. Best for: anyone who wants the actual beat-sync feature without a paywall. Niche labs for glitch-on-beat, photo-montage-on-beat, and VS-maker on the same site.
 - **[Clipchamp](https://clipchamp.com)** — Microsoft-owned web editor with beat markers. Free tier exports up to 1080p. Manual beat alignment, not automatic.
 - **[Kapwing](https://kapwing.com)** — Browser editor with a free tier (with watermark). Has a beat-detect tool but it's behind login.
+- [NovaCut](https://github.com/office212/NovaCut) — Free, open-source (MIT) browser and Android editor whose Magic Edit cuts clips on the beat; multi-track timeline, text layers and real on-device export with no upload, account or watermark.
 
 ## Free desktop editors
 
